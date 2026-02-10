@@ -1,3 +1,5 @@
+bot:
+  automerge: true
 conda_build_tool: rattler-build
 github:
   branch_name: main
@@ -5,3 +7,9 @@ github:
 conda_build:
   error_overlinking: true
 conda_forge_output_validation: true
+build_platform: 
+  osx_arm64: osx_64
+provider:
+  linux_aarch64: azure
+  linux_64: azure
+test: native_and_emulated
